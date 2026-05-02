@@ -1,0 +1,9 @@
+config.json
+beszelgetesek/
+beallitasok.json
+__pycache__/
+build/
+dist/
+*.spec
+*.pyc
+.DS_Store
